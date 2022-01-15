@@ -1,3 +1,6 @@
+# **Notice this feature was not supported now.**
+
+
 ### Limitation
 * To access the page you must serve the page locally or have it hosted on a live server somewhere.  **[LiveServer](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)** (an extension for Visual Studio Code was recommended for local server)
 * You need to clean the multiple report output folder manually every time before you run a series of tests.
